@@ -632,11 +632,6 @@ binds {
     Mod+Shift+P { power-off-monitors; }
 }
 
-environment {
-    QT_QPA_PLATFORM "wayland;xcb"
-    QT_QPA_PLATFORMTHEME "xdgdesktopportal"
-}
-
 // DMS Include Configs
 include "dms/windowrules.kdl"
 include "dms/binds.kdl"
