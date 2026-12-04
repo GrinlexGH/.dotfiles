@@ -337,7 +337,7 @@ window-rule {
 }
 
 window-rule {
-    match app-id=r#"telegram"#
+    match app-id=r#"(telegram|vesktop|discord)"#
     open-on-workspace "social"
 }
 
