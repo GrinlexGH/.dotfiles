@@ -329,15 +329,21 @@ window-rule {
 }
 
 workspace "main"
-workspace "secondary-1"
+workspace "misc"
+workspace "social"
 
 window-rule {
     open-maximized true
 }
 
 window-rule {
+    match app-id=r#"telegram"#
+    open-on-workspace "social"
+}
+
+window-rule {
     match app-id=r#"(spotify$|Happ$)"#
-    open-on-workspace "secondary-1"
+    open-on-workspace "misc"
 }
 
 window-rule {
