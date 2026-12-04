@@ -195,7 +195,7 @@ layout {
     border {
         // The settings are the same as for the focus ring.
         // If you enable the border, you probably want to disable the focus ring.
-         off
+        off
 
         width 4
         active-color "#ffc87f"
@@ -326,6 +326,18 @@ window-rule {
     // - Flatpak Firefox (app-id is "org.mozilla.firefox")
     match app-id=r#"firefox$"# title="^Picture-in-Picture$"
     open-floating true
+}
+
+workspace "main"
+workspace "secondary-1"
+
+window-rule {
+    open-maximized true
+}
+
+window-rule {
+    match app-id=r#"(spotify$|Happ$)"#
+    open-on-workspace "secondary-1"
 }
 
 // Example: block out two password managers from screen capture.
