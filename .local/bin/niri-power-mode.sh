@@ -45,8 +45,7 @@ apply_power_state() {
     fi
 }
 
-apply_power_state
-
-udevadm monitor --udev --subsystem-match=power_supply | while read -r _; do
+while true; do
     apply_power_state
+    sleep 2
 done
