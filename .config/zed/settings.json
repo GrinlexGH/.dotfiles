@@ -58,4 +58,7 @@
       "language_servers": ["ruff"],
     },
   },
+  "file_types": {
+    "YAML": [".clang-tidy", ".clang-format"],
+  },
 }
