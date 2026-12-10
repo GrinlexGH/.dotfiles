@@ -3,6 +3,8 @@ Diagnostics:
     FastCheckFilter: None
   UnusedIncludes: Strict
   MissingIncludes: Strict
+  Includes:
+    AnalyzeAngledIncludes: true
 Completion:
   HeaderInsertion: IWYU
 
