@@ -1,10 +1,16 @@
 Diagnostics:
   ClangTidy:
     FastCheckFilter: None
+  UnusedIncludes: None
+  MissingIncludes: None
+Completion:
+  HeaderInsertion: None
+
+---
+If:
+  PathMatch: '.*labwork[^/]*/.*'
+Diagnostics:
   UnusedIncludes: Strict
   MissingIncludes: Strict
   Includes:
     AnalyzeAngledIncludes: true
-Completion:
-  HeaderInsertion: IWYU
-
