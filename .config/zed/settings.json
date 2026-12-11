@@ -46,7 +46,11 @@
   "lsp": {
     "clangd": {
       "binary": {
-        "arguments": ["--compile-commands-dir=build/Debug", "--clang-tidy"],
+        "arguments": [
+          "--compile-commands-dir=build/Debug",
+          "--clang-tidy",
+          "--experimental-modules-support",
+        ],
       },
     },
   },
