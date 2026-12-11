@@ -1,16 +1,14 @@
 Diagnostics:
   ClangTidy:
     FastCheckFilter: None
-  UnusedIncludes: None
-  MissingIncludes: None
-Completion:
-  HeaderInsertion: None
-
----
-If:
-  PathMatch: '.*labwork[^/]*/.*'
-Diagnostics:
   UnusedIncludes: Strict
   MissingIncludes: Strict
   Includes:
     AnalyzeAngledIncludes: true
+    IgnoreHeader:
+      - 'Windows Kits[/\\].*[/\\](um|shared|winrt|cppwinrt)[/\\].*'
+      - 'Windows Kits[/\\].*[/\\]ucrt[/\\]corecrt.*\.h'
+      - 'vulkan[/\\].*'
+      - 'vk_mem_alloc.*'
+Completion:
+  HeaderInsertion: IWYU
