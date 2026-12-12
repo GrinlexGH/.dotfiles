@@ -221,10 +221,10 @@ RULE_PRIOS=(1500 2000 2001 2002 2003 2004 2005)
 MARK_INBOUND=0x64          # 100 decimal
 MARK_MASK=0xff
 
-# Space separated list of docker IPs. Up to 39 IPs.
-# Usually 172.17.0.0/16 172.18.0.0/16 172.19.0.0/16
-# BE CAREFUL! HAPP MAY TAKE 172.19.0.0/16 WHICH DOCKER MAY USE
-DOCKER_NETS="10.200.0.0/24 10.201.0.0/24"
+# Space-separated list of Docker subnets (up to 39 entries).
+# Must match "default-address-pools" in /etc/docker/daemon.json.
+# Avoid 172.16.0.0/12 (Docker's default) since Happ TUN may take 172.19.0.0/16.
+DOCKER_NETS="10.200.0.0/16"
 
 SVC_TCP_PORTS="80,443,25565"
 SVC_UDP_PORTS="25565,24454"
