@@ -332,7 +332,8 @@ workspace "misc"
 workspace "social"
 
 window-rule {
-    open-maximized true
+    exclude is-floating=true
+    open-maximized-to-edges true
 }
 
 window-rule {
