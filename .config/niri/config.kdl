@@ -332,17 +332,12 @@ workspace "misc"
 workspace "social"
 
 window-rule {
-    exclude is-floating=true
-    open-maximized-to-edges true
-}
-
-window-rule {
     match app-id=r#"(telegram|vesktop|discord)"#
     open-on-workspace "social"
 }
 
 window-rule {
-    match app-id=r#"(spotify$|Happ$)"#
+    match app-id=r#"(.*youtube.*music$|spotify$|Happ$)"#
     open-on-workspace "misc"
 }
 
