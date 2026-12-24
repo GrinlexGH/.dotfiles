@@ -18,7 +18,7 @@ return {
                 cmd = {
                     "clangd", "--background-index", "--clang-tidy",
                     "-j=" .. tostring(vim.uv.available_parallelism()),
-                    "--header-insertion=never", "--compile-commands-dir=build", "--enable-config"
+                    "--compile-commands-dir=build", "--enable-config"
                 }
             },
             jdtls = { },
