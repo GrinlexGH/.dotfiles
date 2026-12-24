@@ -12,16 +12,3 @@ Diagnostics:
       - 'vk_mem_alloc.*'
 Completion:
   HeaderInsertion: IWYU
-
----
-If:
-  PathMatch:
-    - .*[/\\]skylabs.*
-
-Diagnostics:
-  ClangTidy:
-    FastCheckFilter: None
-  UnusedIncludes: Strict
-  MissingIncludes: None
-Completion:
-  HeaderInsertion: Never
