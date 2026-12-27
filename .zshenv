@@ -66,4 +66,4 @@ if [[ -z $VULKAN_SDK && -d $HOME/VulkanSDK ]]; then
 fi
 
 # SSH Agent
-type ssh-agent &>/dev/null && eval "$(ssh-agent -s)" &>/dev/null
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
